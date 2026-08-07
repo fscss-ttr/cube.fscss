@@ -6,7 +6,7 @@
 
 /* ---- 0. Design Tokens ---- */
 @define cube-root(root:root){`
-@use(root){
+:@use(root){
   /* geometry */
   --cube-size: 200px;
   --cube-half: 100px;
