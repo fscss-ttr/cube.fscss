@@ -4,7 +4,7 @@
    Requires FSCSS v1.1.24+
    ============================================ */
 
-/* ---- 0. Design Tokens ---- */
+/* ---- 0. Design Tokens ----*/
 @define cube-root(root:root){`
 :@use(root){
   /* geometry */
