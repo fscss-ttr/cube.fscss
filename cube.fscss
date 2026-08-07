@@ -4,7 +4,7 @@
    Requires FSCSS v1.1.24+
    ============================================ */
 
-/* ---- 0. Design Tokens ----*/
+
 @define cube-root(root:root){`
 :@use(root){
   /* geometry */
@@ -128,10 +128,6 @@
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
 }
-@keyframes fireFloat {
-  0%   { transform: translateY(0px) scale(1); filter: drop-shadow(0 0 10px #ff4e00); }
-  100% { transform: translateY(-6px) scale(1.08); filter: drop-shadow(0 0 25px #ff9900); }
-}
 
 @use(target) {
   background: linear-gradient(45deg, #cc3300, #ff6600, #ffcc00, #ff6600, #cc3300);
@@ -139,7 +135,7 @@
   -*-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: firePulse 2s ease-in-out infinite, fireFloat 1.5s ease-in-out infinite alternate;
+ animation: firePulse 2s ease-in-out infinite;
 }
 `}
 
@@ -308,3 +304,4 @@
     radial-gradient(circle var(--cube-dot-size) at 75% 80%, var(--cube-dot-color) 99%, transparent 100%);
 }
 `}
+
