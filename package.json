@@ -1,0 +1,60 @@
+{
+  "name": "cube",
+  "version": "1.0.0",
+  "description": "Pure CSS 3D cube module for the FSCSS ecosystem — geometry, faces, and animated content micros.",
+  "extension": "fscss",
+  "fscss_version": "^1.1.24",
+  "blocked_methods": [],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fscss-ttr/cube.fscss"
+  },
+  "bugs": {
+    "url": "https://github.com/fscss-ttr/cube.fscss/issues"
+  },
+  "file": {
+    "usage": {
+      "directive": "cube-*",
+      "helpers": [
+        "cube-root",
+        "cube-size",
+        "cube-scene",
+        "cube-wrapper",
+        "cube-face",
+        "cube-inner",
+        "cube-face-front",
+        "cube-face-back",
+        "cube-face-top",
+        "cube-face-bottom",
+        "cube-face-right",
+        "cube-face-left",
+        "cube-micro-fire",
+        "cube-micro-matrix",
+        "cube-micro-neon",
+        "cube-micro-float",
+        "cube-micro-glass",
+        "cube-micro-holo",
+        "cube-micro-glitch",
+        "cube-micro-dice"
+      ]
+    },
+    "modules": [
+      "./cube.fscss"
+    ],
+    "remote": "./cube.fscss"
+  },
+  "author": {
+    "name": "fscss-ttr"
+  },
+  "keywords": [
+    "fscss",
+    "css",
+    "3d",
+    "cube",
+    "clip-path",
+    "css-only",
+    "dice",
+    "animation"
+  ],
+  "license": "MIT"
+}
