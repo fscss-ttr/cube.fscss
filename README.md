@@ -1,7 +1,7 @@
 # cube.fscss
 
 > Pure CSS 3D cube module for the FSCSS ecosystem.
-> No JavaScript. No SVG. No canvas — just `transform-style: preserve-3d` doing the work.
+> No JavaScript. No SVG. No canvas.
 
 **MIT Licensed** · [github.com/fscss-ttr/cube.fscss](https://github.com/fscss-ttr/cube.fscss)
 Requires FSCSS **v1.1.24+**
