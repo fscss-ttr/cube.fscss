@@ -98,7 +98,7 @@ left   → rotateY(-90deg) translateZ(half)
 ### CDN / Runtime
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.1.24/exec.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.6/runtime.min.js" defer></script>
 ```
 
 Then import inside any `<style>` block:
@@ -343,7 +343,7 @@ Dot size and color come from `--cube-dot-size` / `--cube-dot-color`, so they sca
 ### Minimal spinning cube
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.1.24/exec.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.6/runtime.min.js" defer></script>
 
 <style>
 @import((*) from cube)
@@ -382,7 +382,7 @@ Dot size and color come from `--cube-dot-size` / `--cube-dot-color`, so they sca
 ### Dice cube
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.1.24/exec.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.6/runtime.min.js" defer></script>
 
 <style>
 @import((*) from cube)
